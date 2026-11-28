@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aftermath Recovery in Motion Inc. | Rapid Disaster Relief & Clearance - Grenada</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0F172A',
+                            navyLight: '#1E293B',
+                            orange: '#F97316',
+                            orangeHover: '#EA580C',
+                            emerald: '#10B981',
+                            emeraldDark: '#059669',
+                            slateBg: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-slateBg text-slate-800 font-sans antialiased selection:bg-brand-orange selection:text-white">
+
+    <!-- Top Official Verification Bar -->
+    <div class="bg-brand-navy text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center sm:text-left">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-brand-emerald animate-pulse"></span>
+                <span>Registered Non-Profit Organization • State of Grenada (Companies Act Cap. 58A)</span>
+            </div>
+            <div class="font-medium text-slate-200">
+                Company No. <span class="text-brand-orange font-semibold">2026/C214</span> • Inc. July 22, 2026
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Custom SVG Logo & Brand Name -->
+                <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-12 h-12 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <!-- Custom SVG Logo: Shield + Motion Path + Tropical Leaf/Compass -->
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-sm">
+                            <!-- Outer Shield Base (Deep Navy) -->
+                            <path d="M32 4L8 14V30C8 45.5 18.2 58.6 32 62C45.8 58.6 56 45.5 56 30V14L32 4Z" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+                            <!-- Inner Shield Accent Ring -->
+                            <path d="M32 8.5L12 16.8V30C12 43.2 20.6 54.4 32 57.5C43.4 54.4 52 43.2 52 30V16.8L32 8.5Z" stroke="#334155" stroke-width="1"/>
+                            <!-- Emerald Resilience Leaf / Horizon -->
+                            <path d="M16 36C22 28 34 25 48 27C43 37 32 43 16 36Z" fill="#10B981" fill-opacity="0.9"/>
+                            <!-- Rescue Orange Dynamic Motion Road / Clearing Path -->
+                            <path d="M15 44C23 36 33 34 49 34L45 41C34 41 25 43 19 49L15 44Z" fill="#F97316"/>
+                            <!-- Compass North Star / Action Spark -->
+                            <path d="M32 13L34.2 19.8L41 22L34.2 24.2L32 31L29.8 24.2L23 22L29.8 19.8L32 13Z" fill="#FFFFFF"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block text-base sm:text-lg font-extrabold tracking-tight text-brand-navy leading-tight">
+                            Aftermath Recovery
+                        </span>
+                        <span class="block text-xs sm:text-sm font-bold text-brand-orange tracking-wider uppercase">
+                            In Motion Inc.
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="#mission" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition">Mission & Operations</a>
+                    <a href="#volunteers" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition">Volunteer Roster</a>
+                    <a href="#donate" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition">Support & Donate</a>
+                    <a href="#roadmap" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition">Collaborations</a>
+                    <a href="#credentials" class="text-sm font-semibold text-slate-600 hover:text-brand-navy transition">Credentials</a>
+                </nav>
+
+                <!-- Header Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="#volunteers" class="px-4 py-2.5 text-sm font-semibold text-brand-navy bg-slate-100 hover:bg-slate-200 rounded-xl transition">
+                        Join Crew
+                    </a>
+                    <a href="#donate" class="px-5 py-2.5 text-sm font-semibold text-white bg-brand-orange hover:bg-brand-orangeHover rounded-xl shadow-sm hover:shadow transition flex items-center gap-2">
+                        <i data-lucide="heart-handshake" class="w-4 h-4"></i>
+                        <span>Donate</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#mission" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">Mission & Operations</a>
+            <a href="#volunteers" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">Volunteer Roster</a>
+            <a href="#donate" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">Support & Donate</a>
+            <a href="#roadmap" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">Future Collaborations</a>
+            <a href="#credentials" class="block px-3 py-2.5 rounded-xl text-base font-semibold text-slate-700 hover:bg-slate-50">Official Credentials</a>
+            <div class="pt-3 flex flex-col gap-2">
+                <a href="#volunteers" class="w-full text-center px-4 py-3 text-sm font-bold text-brand-navy bg-slate-100 rounded-xl">Join Response Crew</a>
+                <a href="#donate" class="w-full text-center px-4 py-3 text-sm font-bold text-white bg-brand-orange rounded-xl">Fund Gear & Sustenance</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="relative bg-brand-navy text-white overflow-hidden">
+        <!-- Subtle Geometric Background Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+                <defs>
+                    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-pattern)" />
+            </svg>
+        </div>
+        <!-- Ambient Color Glows -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-brand-orange/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-brand-emerald/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/90 border border-slate-700 text-brand-emerald text-xs sm:text-sm font-semibold">
+                        <i data-lucide="shield-check" class="w-4 h-4"></i>
+                        <span>Serving Grenada, Carriacou & Petite Martinique</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12]">
+                        Rapid Post-Disaster Clearance &amp; <span class="text-brand-orange">Community Recovery</span> Across Grenada
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+                        When natural disasters strike, blocked roads and hazardous debris delay emergency aid. <strong class="text-white">Aftermath Recovery in Motion Inc.</strong> mobilizes dedicated, trained, and fully equipped volunteer crews to clear pathways, restore safe passage, and help communities bounce back faster.
+                    </p>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                        <a href="#volunteers" class="px-7 py-4 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-bold text-base shadow-lg shadow-brand-orange/25 transition flex items-center justify-center gap-2.5">
+                            <i data-lucide="hard-hat" class="w-5 h-5"></i>
+                            <span>Join the Response Crew</span>
+                        </a>
+                        <a href="#donate" class="px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-base backdrop-blur-sm transition flex items-center justify-center gap-2.5">
+                            <i data-lucide="package-plus" class="w-5 h-5 text-brand-emerald"></i>
+                            <span>Fund Gear &amp; Sustenance</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Metrics Strip -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white">100%</div>
+                            <div class="text-xs sm:text-sm text-slate-400">PPE &amp; Tool Equipped</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-brand-emerald">7 Parishes</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Island-Wide Coverage</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-brand-orange">Full Care</div>
+                            <div class="text-xs sm:text-sm text-slate-400">Field Food &amp; Hydration</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Card: Live Readiness & Brand Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-brand-navyLight/90 border border-slate-700/80 rounded-2xl p-6 sm:p-8 shadow-2xl backdrop-blur-md space-y-6">
+                        <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+                            <div class="flex items-center gap-3">
+                                <div class="p-2.5 rounded-xl bg-brand-orange/15 text-brand-orange">
+                                    <i data-lucide="activity" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <h2 class="font-bold text-white text-base">Deployment Readiness</h2>
+                                    <p class="text-xs text-slate-400">Volunteer Roster &amp; Gear Status</p>
+                                </div>
+                            </div>
+                            <span class="px-3 py-1 rounded-full text-xs font-bold bg-brand-emerald/20 text-brand-emerald border border-brand-emerald/30">
+                                Recruiting Now
+                            </span>
+                        </div>
+
+                        <!-- Operational Pillars Summary -->
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3.5 bg-slate-900/60 p-3.5 rounded-xl border border-slate-800">
+                                <i data-lucide="axe" class="w-5 h-5 text-brand-orange flex-shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white">Safe Passage First</h3>
+                                    <p class="text-xs text-slate-400 mt-0.5">Clearing fallen trees, landslides, and storm debris from community roads.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 bg-slate-900/60 p-3.5 rounded-xl border border-slate-800">
+                                <i data-lucide="shield" class="w-5 h-5 text-brand-emerald flex-shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white">Zero Out-of-Pocket Crew Care</h3>
+                                    <p class="text-xs text-slate-400 mt-0.5">We supply safety helmets, gloves, chainsaws, clean drinking water, and hot meals during deployment.</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 bg-slate-900/60 p-3.5 rounded-xl border border-slate-800">
+                                <i data-lucide="file-check-2" class="w-5 h-5 text-sky-400 flex-shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h3 class="text-sm font-bold text-white">Incorporated Non-Profit</h3>
+                                    <p class="text-xs text-slate-400 mt-0.5">Reg. No. 2026/C214 • State of Grenada • Incorporated 22nd July 2026.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-1">
+                            <a href="#volunteers" class="w-full py-3 px-4 rounded-xl bg-brand-emerald hover:bg-brand-emeraldDark text-brand-navy font-bold text-sm transition flex items-center justify-center gap-2">
+                                <span>Register for Volunteer Roster</span>
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. CORE OPERATIONS (3-CARD GRID) -->
+    <section id="mission" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">How We Operate</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy">
+                Built for Action After the Storm Passes
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg">
+                Our operational model focuses on speed, volunteer safety, and reliable field logistics so communities can reconnect with emergency services and essential supplies.
+            </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Card 1: Rapid Passage Clearance -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-brand-orange/10 text-brand-orange flex items-center justify-center mb-6">
+                        <i data-lucide="route" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Rapid Passage Clearance</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Trained response crews are dispatched immediately after hurricanes, severe storms, or landslides to clear blocked roads, driveways, and public access routes—making corridors safe for ambulances, utility trucks, and residents.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-brand-navy">
+                    <span class="w-2 h-2 rounded-full bg-brand-orange"></span>
+                    <span>Priority Corridor &amp; Community Access</span>
+                </div>
+            </div>
+
+            <!-- Card 2: Full Safety Gear & Tools -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-brand-navy/10 text-brand-navy flex items-center justify-center mb-6">
+                        <i data-lucide="wrench" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Full Safety Gear &amp; Tools</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Serious disaster recovery demands proper protection. Every deployed volunteer is outfitted with heavy-duty PPE (helmets, eye/ear protection, cut-resistant gloves, high-vis vests, boots) alongside chainsaws, machetes, ropes, and hand tools.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-brand-navy">
+                    <span class="w-2 h-2 rounded-full bg-brand-navy"></span>
+                    <span>Strict PPE &amp; Equipment Standards</span>
+                </div>
+            </div>
+
+            <!-- Card 3: Crew Sustenance & Care -->
+            <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-14 h-14 rounded-2xl bg-brand-emerald/10 text-brand-emeraldDark flex items-center justify-center mb-6">
+                        <i data-lucide="utensils" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-brand-navy mb-3">Crew Sustenance &amp; Care</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Physical clean-up in tropical conditions is demanding. We take full care of our deployed teams by providing continuous hydration, electrolytes, nutritious meals, and field rest support so crews remain strong, focused, and safe.
+                    </p>
+                </div>
+                <div class="pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-brand-emeraldDark">
+                    <span class="w-2 h-2 rounded-full bg-brand-emerald"></span>
+                    <span>Hydration, Meals &amp; Field Welfare</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. INTERACTIVE VOLUNTEER ROSTER & APPLICATION PORTAL -->
+    <section id="volunteers" class="py-16 sm:py-24 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-emeraldDark">Volunteer Response Network</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy mt-2">
+                    Join Our Trained Clean-Up Roster
+                </h2>
+                <p class="text-slate-600 text-base sm:text-lg mt-3">
+                    We are building a dedicated roster of serious, dependable volunteers across all parishes in Grenada. Register your details and skills below to be included in pre-disaster orientation and emergency dispatch lists.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                <!-- Left: Volunteer Application Form -->
+                <div class="lg:col-span-6 bg-brand-slateBg p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm">
+                    <h3 class="text-xl font-bold text-brand-navy mb-1">Volunteer Registration</h3>
+                    <p class="text-xs text-slate-500 mb-6">All volunteers receive safety briefings, PPE, tools, food, and hydration during active deployments.</p>
+
+                    <form id="volunteer-form" class="space-y-4">
+                        <div>
+                            <label for="vol-name" class="block text-sm font-semibold text-slate-700 mb-1">Full Name *</label>
+                            <input type="text" id="vol-name" required placeholder="e.g., Marcus Charles"
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition">
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="vol-parish" class="block text-sm font-semibold text-slate-700 mb-1">Parish / Dependency *</label>
+                                <select id="vol-parish" required
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition">
+                                    <option value="St. George">St. George</option>
+                                    <option value="St. Andrew">St. Andrew</option>
+                                    <option value="St. David">St. David</option>
+                                    <option value="St. Patrick">St. Patrick</option>
+                                    <option value="St. Mark">St. Mark</option>
+                                    <option value="St. John">St. John</option>
+                                    <option value="Carriacou & Petite Martinique">Carriacou &amp; Petite Martinique</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="vol-phone" class="block text-sm font-semibold text-slate-700 mb-1">Phone / WhatsApp *</label>
+                                <input type="tel" id="vol-phone" required placeholder="+1 (473) 555-0199"
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Primary Skill / Certification *</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-orange transition">
+                                    <input type="radio" name="vol-skill" value="General Debris Clearance" checked class="text-brand-orange focus:ring-brand-orange">
+                                    <span class="text-xs font-semibold text-slate-700">General Debris Clearance</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-orange transition">
+                                    <input type="radio" name="vol-skill" value="Chainsaw / Heavy Equipment" class="text-brand-orange focus:ring-brand-orange">
+                                    <span class="text-xs font-semibold text-slate-700">Chainsaw / Heavy Tools</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-orange transition">
+                                    <input type="radio" name="vol-skill" value="First Aid / Medical Support" class="text-brand-orange focus:ring-brand-orange">
+                                    <span class="text-xs font-semibold text-slate-700">First Aid / Medical</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-slate-200 bg-white cursor-pointer hover:border-brand-orange transition">
+                                    <input type="radio" name="vol-skill" value="Logistics / 4x4 Driving" class="text-brand-orange focus:ring-brand-orange">
+                                    <span class="text-xs font-semibold text-slate-700">Logistics / 4x4 Driving</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="vol-availability" class="block text-sm font-semibold text-slate-700 mb-1">Deployment Availability *</label>
+                            <select id="vol-availability" required
+                                class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition">
+                                <option value="Immediate Rapid Response (Within 24 hrs)">Immediate Rapid Response (Within 24 hrs of All-Clear)</option>
+                                <option value="Weekends & Emergency Call-Outs">Weekends &amp; Emergency Call-Outs</option>
+                                <option value="Supply & Sustenance Support">Base / Supply &amp; Sustenance Support</option>
+                            </select>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full py-3.5 px-6 rounded-xl bg-brand-navy hover:bg-brand-navyLight text-white font-bold text-sm shadow-md transition flex items-center justify-center gap-2 mt-2">
+                            <i data-lucide="user-plus" class="w-4 h-4 text-brand-orange"></i>
+                            <span>Submit Volunteer Application</span>
+                        </button>
+                    </form>
+
+                    <!-- Instant Registration Confirmation Toast Box -->
+                    <div id="volunteer-feedback" class="hidden mt-4 p-4 rounded-xl bg-brand-emerald/15 border border-brand-emerald text-brand-navy text-sm">
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-emeraldDark flex-shrink-0 mt-0.5"></i>
+                            <div>
+                                <p class="font-bold text-brand-emeraldDark">Application Added to Active Roster!</p>
+                                <p id="volunteer-feedback-text" class="text-xs text-slate-700 mt-1"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Live Parish Readiness & Active Roster Preview -->
+                <div class="lg:col-span-6 space-y-6">
+                    <!-- Parish Coverage Tracker -->
+                    <div class="bg-brand-navy text-white p-6 sm:p-8 rounded-2xl shadow-md">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                            <div>
+                                <h3 class="text-lg font-bold">Parish Readiness Overview</h3>
+                                <p class="text-xs text-slate-400">Open response crew slots across Grenada</p>
+                            </div>
+                            <span id="total-volunteers-badge" class="px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold">
+                                Recruiting All 7 Parishes
+                            </span>
+                        </div>
+
+                        <div id="parish-stats-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            <!-- Populated dynamically by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Recent Verified Volunteers List -->
+                    <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+                        <div class="flex items-center justify-between mb-4">
+                            <h4 class="font-bold text-brand-navy text-base flex items-center gap-2">
+                                <i data-lucide="users" class="w-4 h-4 text-brand-orange"></i>
+                                <span>Registered Crew Roster (Live Preview)</span>
+                            </h4>
+                            <span class="text-xs text-slate-400">Personal names kept private</span>
+                        </div>
+
+                        <div id="roster-list" class="space-y-3 max-h-72 overflow-y-auto pr-1">
+                            <!-- Populated dynamically by JS -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE DONATION & GEAR SPONSORSHIP PORTAL -->
+    <section id="donate" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+            <span class="text-xs font-bold uppercase tracking-widest text-brand-orange">Direct Community Support</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-navy">
+                Equip a Crew. Sustain a Community.
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg">
+                Your financial support directly purchases safety helmets, chainsaws, fuel, clean drinking water, and hot meals for volunteers working on the front lines of post-disaster recovery.
+            </p>
+        </div>
+
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden">
+            <div class="grid md:grid-cols-12">
+                <!-- Left Column: Donation Selection -->
+                <div class="md:col-span-7 p-6 sm:p-10 space-y-6">
+                    <!-- Frequency & Currency Controls -->
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200">
+                            <button type="button" id="freq-onetime" onclick="setFrequency('One-Time')"
+                                class="px-4 py-2 rounded-lg text-xs font-bold bg-brand-navy text-white shadow-sm transition">
+                                One-Time Gift
+                            </button>
+                            <button type="button" id="freq-monthly" onclick="setFrequency('Monthly')"
+                                class="px-4 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-navy transition">
+                                Monthly Sustainer
+                            </button>
+                        </div>
+
+                        <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200">
+                            <button type="button" id="curr-xcd" onclick="setCurrency('XCD')"
+                                class="px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-brand-navy shadow-sm transition">
+                                XCD ($)
+                            </button>
+                            <button type="button" id="curr-usd" onclick="setCurrency('USD')"
+                                class="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-navy transition">
+                                USD ($)
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Preset Impact Tiers -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Select Sponsorship Tier</label>
+                        <div id="donation-tiers" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <!-- Tier 1 -->
+                            <button type="button" onclick="selectTier(25, 10, 'Hydration & Field Meals for 1 Crew Member')"
+                                class="tier-btn active-tier text-left p-4 rounded-2xl border-2 border-brand-orange bg-brand-orange/5 transition">
+                                <div class="text-lg font-extrabold text-brand-navy tier-price" data-xcd="$25 XCD" data-usd="$10 USD">$25 XCD</div>
+                                <div class="text-xs text-slate-600 mt-1 leading-snug">Hydration &amp; meals for 1 volunteer</div>
+                            </button>
+
+                            <!-- Tier 2 -->
+                            <button type="button" onclick="selectTier(100, 37, 'Full PPE Safety Kit (Helmet, Gloves, Vest, Boots)')"
+                                class="tier-btn text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-brand-orange/50 transition">
+                                <div class="text-lg font-extrabold text-brand-navy tier-price" data-xcd="$100 XCD" data-usd="$37 USD">$100 XCD</div>
+                                <div class="text-xs text-slate-600 mt-1 leading-snug">Full PPE safety gear kit</div>
+                            </button>
+
+                            <!-- Tier 3 -->
+                            <button type="button" onclick="selectTier(250, 92, 'Chainsaw Fuel, Blades & Heavy Clearance Tools')"
+                                class="tier-btn text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-brand-orange/50 transition">
+                                <div class="text-lg font-extrabold text-brand-navy tier-price" data-xcd="$250 XCD" data-usd="$92 USD">$250 XCD</div>
+                                <div class="text-xs text-slate-600 mt-1 leading-snug">Chainsaw fuel &amp; heavy tools</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Custom Amount Input -->
+                    <div>
+                        <label for="custom-amount" class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1.5">Or Enter Custom Amount</label>
+                        <div class="relative">
+                            <span id="currency-prefix" class="absolute inset-y-0 left-0 pl-4 flex items-center text-slate-500 font-bold text-sm">XCD $</span>
+                            <input type="number" id="custom-amount" min="5" placeholder="Enter amount..."
+                                oninput="handleCustomAmount(this.value)"
+                                class="w-full pl-16 pr-4 py-3 rounded-xl border border-slate-300 text-slate-900 font-bold text-sm focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none">
+                        </div>
+                    </div>
+
+                    <!-- Donor Details -->
+                    <div class="grid sm:grid-cols-2 gap-3 pt-1">
+                        <div>
+                            <label for="donor-name" class="block text-xs font-semibold text-slate-700 mb-1">Your Name / Organization</label>
+                            <input type="text" id="donor-name" placeholder="Optional or Anonymous"
+                                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-brand-orange outline-none">
+                        </div>
+                        <div>
+                            <label for="donor-email" class="block text-xs font-semibold text-slate-700 mb-1">Email for Receipt *</label>
+                            <input type="email" id="donor-email" required placeholder="you@example.com"
+                                class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:ring-2 focus:ring-brand-orange outline-none">
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="processDonation()"
+                        class="w-full py-4 px-6 rounded-xl bg-brand-orange hover:bg-brand-orangeHover text-white font-extrabold text-base shadow-lg shadow-brand-orange/25 transition flex items-center justify-center gap-2">
+                        <i data-lucide="lock" class="w-4 h-4"></i>
+                        <span id="donate-cta-label">Proceed to Sponsor ($25 XCD)</span>
+                    </button>
+                    <p class="text-[11px] text-center text-slate-400">
+                        Supports Stripe, WiPay Caribbean, and PayPal integration for instant online contributions.
+                    </p>
+                </div>
+
+                <!-- Right Column: Impact Summary Box -->
+                <div class="md:col-span-5 bg-brand-navy text-white p-6 sm:p-10 flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-emerald/20 text-brand-emerald text-xs font-bold">
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                            <span>Direct Impact Allocation</span>
+                        </div>
+
+                        <div>
+                            <div class="text-xs uppercase tracking-wider text-slate-400">Selected Contribution</div>
+                            <div id="summary-amount" class="text-3xl font-extrabold text-white mt-1">$25 XCD</div>
+                            <div id="summary-freq" class="text-xs text-brand-orange font-semibold mt-0.5">One-Time Contribution</div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-800/80 border border-slate-700 space-y-2">
+                            <div class="text-xs font-bold text-slate-300 uppercase">What This Funds:</div>
+                            <p id="summary-impact" class="text-sm text-white font-medium leading-relaxed">
+                                Hydration &amp; Field Meals for 1 Crew Member
+                            </p>
+                        </div>
+
+                        <ul class="space-y-2.5 text-xs text-slate-300">
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-emerald flex-shrink-0"></i>
+                                <span>100% dedicated to field gear, tools, and volunteer sustenance</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-emerald flex-shrink-0"></i>
+                                <span>Registered Grenadian Non-Profit (2026/C214)</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i data-lucide="check" class="w-4 h-4 text-brand-emerald flex-shrink-0"></i>
+                                <span>Official digital pledge receipt issued immediately</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-8 mt-8 border-t border-slate-800 text-xs text-slate-400">
+                        Prefer bank transfer or physical gear donation (chainsaws, PPE, bottled water)? Contact our logistics coordinator upon receipt.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ROADMAP & PLANNED COLLABORATIONS -->
+    <section id="roadmap" class="py-16 sm:py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-emerald">Strategic Growth &amp; Training</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">
+                    Future Collaborations &amp; Disaster Preparedness
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg mt-3">
+                    As Aftermath Recovery in Motion Inc. grows, we are actively working toward formal training and operational coordination with Grenada's leading disaster response agencies.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Phase 1 -->
+                <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-7 relative">
+                    <span class="inline-block px-3 py-1 rounded-full bg-brand-emerald/20 text-brand-emerald text-xs font-bold mb-4">
+                        Phase 1 • Active Now
+                    </span>
+                    <h3 class="text-xl font-bold text-white mb-2">Crew Roster &amp; Gear Mobilization</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Building a verified island-wide list of committed volunteers, acquiring essential PPE and clearance tools, and establishing rapid parish-level dispatch protocols.
+                    </p>
+                </div>
+
+                <!-- Phase 2: Grenada Red Cross & NADMA -->
+                <div class="bg-slate-800/70 border border-brand-orange/40 rounded-2xl p-7 relative">
+                    <span class="inline-block px-3 py-1 rounded-full bg-brand-orange/20 text-brand-orange text-xs font-bold mb-4">
+                        Phase 2 • In Development
+                    </span>
+                    <h3 class="text-xl font-bold text-white mb-2">Agency Training &amp; Coordination</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Pursuing collaborative training and disaster-response alignment with the <strong class="text-white">Grenada Red Cross</strong> and <strong class="text-white">NADMA (National Disaster Management Agency)</strong> to certify crews in First Aid, chainsaw safety, and national emergency protocols.
+                    </p>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="bg-slate-800/70 border border-slate-700 rounded-2xl p-7 relative">
+                    <span class="inline-block px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 text-xs font-bold mb-4">
+                        Phase 3 • Expanding Services
+                    </span>
+                    <h3 class="text-xl font-bold text-white mb-2">Comprehensive Community Resilience</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Expanding beyond immediate road clearance to assist vulnerable households with structural debris removal, pre-storm preventative tree trimming, and community relief distribution.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. OFFICIAL VERIFICATION, SOCIAL LAUNCH & FOOTER -->
+    <footer id="credentials" class="bg-brand-navy text-slate-300 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid lg:grid-cols-12 gap-12 pb-12 border-b border-slate-800">
+                <!-- Brand & Mission -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div class="flex items-center gap-3">
+                        <div class="w-11 h-11">
+                            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                                <path d="M32 4L8 14V30C8 45.5 18.2 58.6 32 62C45.8 58.6 56 45.5 56 30V14L32 4Z" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+                                <path d="M16 36C22 28 34 25 48 27C43 37 32 43 16 36Z" fill="#10B981"/>
+                                <path d="M15 44C23 36 33 34 49 34L45 41C34 41 25 43 19 49L15 44Z" fill="#F97316"/>
+                                <path d="M32 13L34.2 19.8L41 22L34.2 24.2L32 31L29.8 24.2L23 22L29.8 19.8L32 13Z" fill="#FFFFFF"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="block text-lg font-extrabold text-white leading-tight">Aftermath Recovery</span>
+                            <span class="block text-xs font-bold text-brand-orange uppercase tracking-wider">In Motion Inc.</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        A Grenadian non-profit disaster response initiative dedicated to rapid post-disaster debris clearance, volunteer safety, and restoring safe community passage.
+                    </p>
+
+                    <!-- Upcoming Social Channels Notification -->
+                    <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 space-y-3">
+                        <div class="flex items-center gap-2 text-xs font-bold text-brand-orange uppercase tracking-wider">
+                            <i data-lucide="radio" class="w-4 h-4"></i>
+                            <span>Social Channels Launching Soon</span>
+                        </div>
+                        <p class="text-xs text-slate-400">
+                            Our official Facebook, Instagram, and WhatsApp broadcast channels are launching shortly. Leave your email to get notified when we go live:
+                        </p>
+                        <form id="notify-form" class="flex gap-2">
+                            <input type="email" id="notify-email" required placeholder="Enter your email"
+                                class="flex-1 px-3 py-2 rounded-xl bg-slate-800 border border-slate-700 text-white text-xs focus:ring-1 focus:ring-brand-orange outline-none">
+                            <button type="submit" class="px-4 py-2 rounded-xl bg-brand-emerald hover:bg-brand-emeraldDark text-brand-navy font-bold text-xs transition">
+                                Notify Me
+                            </button>
+                        </form>
+                        <p id="notify-feedback" class="hidden text-xs text-brand-emerald font-medium"></p>
+                    </div>
+                </div>
+
+                <!-- Official Certificate of Incorporation Card -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-900 border border-slate-700/80 rounded-2xl p-6 sm:p-8 shadow-inner">
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-800">
+                            <div class="flex items-center gap-2.5">
+                                <i data-lucide="award" class="w-5 h-5 text-brand-orange"></i>
+                                <h3 class="font-bold text-white text-base">Official Corporate Verification</h3>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-mono">
+                                Reg: 2026/C214
+                            </span>
+                        </div>
+
+                        <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-4 text-sm">
+                            <div>
+                                <dt class="text-xs text-slate-400 uppercase tracking-wider">Registered Entity Name</dt>
+                                <dd class="font-bold text-white mt-0.5">Aftermath Recovery in Motion Inc.</dd>
+                            </div>
+                            <div>
+                                <dt class="text-xs text-slate-400 uppercase tracking-wider">Organization Classification</dt>
+                                <dd class="font-semibold text-brand-emerald mt-0.5">Non-Profit Organization</dd>
+                            </div>
+                            <div>
+                                <dt class="text-xs text-slate-400 uppercase tracking-wider">Jurisdiction &amp; Statute</dt>
+                                <dd class="font-medium text-slate-200 mt-0.5">State of Grenada • Companies Act Cap. 58A</dd>
+                            </div>
+                            <div>
+                                <dt class="text-xs text-slate-400 uppercase tracking-wider">Company Number</dt>
+                                <dd class="font-mono font-bold text-brand-orange mt-0.5">2026/C214</dd>
+                            </div>
+                            <div>
+                                <dt class="text-xs text-slate-400 uppercase tracking-wider">Date of Incorporation</dt>
+                                <dd class="font-medium text-slate-200 mt-0.5">22nd Day of July, 2026</dd>
+                            </div>
+                            <div>
+                                <dt class="text-xs text-slate-400 uppercase tracking-wider">Primary Service Area</dt>
+                                <dd class="font-medium text-slate-200 mt-0.5">Grenada, Carriacou &amp; Petite Martinique</dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>&copy; 2026 Aftermath Recovery in Motion Inc. (Company No. 2026/C214). All Rights Reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#mission" class="hover:text-slate-300 transition">Mission</a>
+                    <a href="#volunteers" class="hover:text-slate-300 transition">Volunteer Roster</a>
+                    <a href="#donate" class="hover:text-slate-300 transition">Donate</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE DONATION CHECKOUT / PLEDGE RECEIPT MODAL -->
+    <div id="donation-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-slate-200 space-y-5 relative animate-[fadeIn_0.2s_ease-out]">
+            <button onclick="closeDonationModal()" aria-label="Close modal"
+                class="absolute top-5 right-5 p-2 rounded-full text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="w-12 h-12 rounded-2xl bg-brand-emerald/15 text-brand-emeraldDark flex items-center justify-center">
+                <i data-lucide="check-circle" class="w-7 h-7"></i>
+            </div>
+
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-orange">Contribution Pledge Confirmed</span>
+                <h3 class="text-2xl font-extrabold text-brand-navy mt-1">Thank You for Standing With Grenada!</h3>
+                <p class="text-xs text-slate-500 mt-1">
+                    Simulated payment gateway receipt preview — ready to connect to your live Stripe, WiPay, or PayPal merchant account.
+                </p>
+            </div>
+
+            <div class="bg-brand-slateBg rounded-2xl p-4 border border-slate-200 space-y-2.5 text-sm">
+                <div class="flex justify-between">
+                    <span class="text-slate-500">Reference ID:</span>
+                    <span id="modal-ref" class="font-mono font-bold text-brand-navy">ARIM-2026-8492</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-500">Donor:</span>
+                    <span id="modal-donor" class="font-semibold text-slate-800">Community Supporter</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-500">Contribution:</span>
+                    <span id="modal-amount" class="font-extrabold text-brand-orange">$25 XCD (One-Time)</span>
+                </div>
+                <div class="pt-2 border-t border-slate-200">
+                    <span class="text-xs text-slate-500 block">Allocated Purpose:</span>
+                    <span id="modal-purpose" class="text-xs font-bold text-brand-navy">Hydration &amp; Field Meals for 1 Crew Member</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-2.5">
+                <button onclick="copyReceiptDetails()"
+                    class="flex-1 py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-brand-navy font-bold text-xs transition flex items-center justify-center gap-1.5">
+                    <i data-lucide="copy" class="w-4 h-4"></i>
+                    <span id="copy-btn-text">Copy Receipt</span>
+                </button>
+                <button onclick="closeDonationModal()"
+                    class="flex-1 py-3 px-4 rounded-xl bg-brand-navy hover:bg-brand-navyLight text-white font-bold text-xs transition">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- APPLICATION JAVASCRIPT -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // ==========================================
+        // 1. VOLUNTEER ROSTER STATE & INTERACTIVITY
+        // ==========================================
+        const allParishes = [
+            "St. George",
+            "St. Andrew",
+            "St. David",
+            "St. Patrick",
+            "St. Mark",
+            "St. John",
+            "Carriacou & Petite Martinique"
+        ];
+
+        // Start with an empty public roster (no pre-populated names)
+        let volunteers = [];
+
+        function renderVolunteerDashboard() {
+            const parishGrid = document.getElementById('parish-stats-grid');
+            const rosterList = document.getElementById('roster-list');
+            const totalBadge = document.getElementById('total-volunteers-badge');
+
+            totalBadge.textContent = volunteers.length === 0
+                ? 'Recruiting All 7 Parishes'
+                : `${volunteers.length} Registered Crew Member${volunteers.length === 1 ? '' : 's'}`;
+
+            // Render Parish Counts / Open Slots
+            parishGrid.innerHTML = allParishes.map(parish => {
+                const count = volunteers.filter(v => v.parish === parish).length;
+                const activeClass = count > 0 ? 'border-brand-emerald/50 bg-slate-800/90' : 'border-slate-700/60 bg-slate-800/40';
+                const badgeColor = count > 0 ? 'text-brand-emerald' : 'text-brand-orange';
+                return `
+                    <div class="p-3 rounded-xl border ${activeClass} flex flex-col justify-between">
+                        <span class="text-xs text-slate-300 font-medium truncate" title="${parish}">${parish}</span>
+                        <div class="flex items-baseline justify-between mt-2">
+                            <span class="text-lg font-extrabold ${badgeColor}">${count > 0 ? count : 'Open'}</span>
+                            <span class="text-[10px] uppercase tracking-wider text-slate-400">${count > 0 ? 'Registered' : 'Slots Open'}</span>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // Render Empty State or Anonymized Crew Entries (never exposing personal names)
+            if (volunteers.length === 0) {
+                rosterList.innerHTML = `
+                    <div class="p-6 rounded-2xl bg-brand-slateBg border border-dashed border-slate-300 text-center space-y-2">
+                        <div class="w-10 h-10 rounded-full bg-brand-orange/10 text-brand-orange flex items-center justify-center mx-auto">
+                            <i data-lucide="user-plus" class="w-5 h-5"></i>
+                        </div>
+                        <p class="text-sm font-bold text-brand-navy">No public crew names listed yet</p>
+                        <p class="text-xs text-slate-600 max-w-md mx-auto leading-relaxed">
+                            Be among the first trained volunteers to register for rapid response in your parish. Complete the registration form to reserve your spot on the dispatch roster.
+                        </p>
+                    </div>
+                `;
+                lucide.createIcons();
+                return;
+            }
+
+            rosterList.innerHTML = volunteers.map((vol, index) => ({ ...vol, crewNumber: index + 1 })).reverse().map(vol => `
+                <div class="p-3.5 rounded-xl bg-brand-slateBg border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-bold text-sm text-brand-navy">Crew Member #${vol.crewNumber}</span>
+                            <span class="px-2 py-0.5 rounded-md bg-brand-emerald/15 text-brand-emeraldDark text-[10px] font-bold">
+                                ${escapeHTML(vol.status)}
+                            </span>
+                        </div>
+                        <div class="text-xs text-slate-500 mt-0.5">
+                            <span class="font-semibold text-slate-700">${escapeHTML(vol.parish)}</span> • ${escapeHTML(vol.skill)}
+                        </div>
+                    </div>
+                    <span class="text-[11px] font-medium text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200 self-start sm:self-center">
+                        ${escapeHTML(vol.availability)}
+                    </span>
+                </div>
+            `).join('');
+        }
+
+        function escapeHTML(str) {
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        // Handle Volunteer Form Submission
+        document.getElementById('volunteer-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('vol-name').value.trim();
+            const parish = document.getElementById('vol-parish').value;
+            const phone = document.getElementById('vol-phone').value.trim();
+            const skill = document.querySelector('input[name="vol-skill"]:checked').value;
+            const availability = document.getElementById('vol-availability').value;
+
+            if (!name || !phone) return;
+
+            volunteers.push({
+                parish,
+                skill,
+                availability,
+                status: "Registered"
+            });
+
+            renderVolunteerDashboard();
+
+            // Show private confirmation box to the applicant without publishing their name in the public roster
+            const feedbackBox = document.getElementById('volunteer-feedback');
+            const feedbackText = document.getElementById('volunteer-feedback-text');
+            feedbackText.textContent = `Thank you, ${name}! You are registered as Crew Member #${volunteers.length} under ${parish} (${skill}). Your name is kept private on the public roster, and our dispatch lead will reach out via WhatsApp/Phone (${phone}) ahead of orientation.`;
+            feedbackBox.classList.remove('hidden');
+
+            this.reset();
+        });
+
+        // Initial render
+        renderVolunteerDashboard();
+
+        // ==========================================
+        // 2. DONATION & SPONSORSHIP PORTAL LOGIC
+        // ==========================================
+        let donationState = {
+            frequency: 'One-Time',
+            currency: 'XCD',
+            xcdAmount: 25,
+            usdAmount: 10,
+            isCustom: false,
+            customValue: 0,
+            purpose: 'Hydration & Field Meals for 1 Crew Member'
+        };
+
+        function updateDonationUI() {
+            const activeAmount = donationState.isCustom
+                ? donationState.customValue
+                : (donationState.currency === 'XCD' ? donationState.xcdAmount : donationState.usdAmount);
+
+            const formatted = `$${activeAmount || 0} ${donationState.currency}`;
+
+            document.getElementById('summary-amount').textContent = formatted;
+            document.getElementById('summary-freq').textContent = `${donationState.frequency} Contribution`;
+            document.getElementById('summary-impact').textContent = donationState.purpose;
+            document.getElementById('donate-cta-label').textContent = `Proceed to Sponsor (${formatted})`;
+            document.getElementById('currency-prefix').textContent = `${donationState.currency} $`;
+
+            // Update tier price labels based on selected currency
+            document.querySelectorAll('.tier-price').forEach(el => {
+                el.textContent = donationState.currency === 'XCD' ? el.dataset.xcd : el.dataset.usd;
+            });
+        }
+
+        function setFrequency(freq) {
+            donationState.frequency = freq;
+            const oneTimeBtn = document.getElementById('freq-onetime');
+            const monthlyBtn = document.getElementById('freq-monthly');
+
+            if (freq === 'One-Time') {
+                oneTimeBtn.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-brand-navy text-white shadow-sm transition';
+                monthlyBtn.className = 'px-4 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-navy transition';
+            } else {
+                monthlyBtn.className = 'px-4 py-2 rounded-lg text-xs font-bold bg-brand-navy text-white shadow-sm transition';
+                oneTimeBtn.className = 'px-4 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-navy transition';
+            }
+            updateDonationUI();
+        }
+
+        function setCurrency(curr) {
+            donationState.currency = curr;
+            const xcdBtn = document.getElementById('curr-xcd');
+            const usdBtn = document.getElementById('curr-usd');
+
+            if (curr === 'XCD') {
+                xcdBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-brand-navy shadow-sm transition';
+                usdBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-navy transition';
+            } else {
+                usdBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-white text-brand-navy shadow-sm transition';
+                xcdBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brand-navy transition';
+            }
+            updateDonationUI();
+        }
+
+        function selectTier(xcd, usd, purpose) {
+            donationState.isCustom = false;
+            donationState.xcdAmount = xcd;
+            donationState.usdAmount = usd;
+            donationState.purpose = purpose;
+            document.getElementById('custom-amount').value = '';
+
+            // Highlight selected card
+            const buttons = document.querySelectorAll('.tier-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('border-brand-orange', 'bg-brand-orange/5');
+                btn.classList.add('border-slate-200');
+            });
+            event.currentTarget.classList.remove('border-slate-200');
+            event.currentTarget.classList.add('border-brand-orange', 'bg-brand-orange/5');
+
+            updateDonationUI();
+        }
+
+        function handleCustomAmount(val) {
+            const numeric = parseFloat(val);
+            if (!isNaN(numeric) && numeric > 0) {
+                donationState.isCustom = true;
+                donationState.customValue = numeric;
+                donationState.purpose = 'General Disaster Gear, Fuel & Crew Sustenance Fund';
+
+                document.querySelectorAll('.tier-btn').forEach(btn => {
+                    btn.classList.remove('border-brand-orange', 'bg-brand-orange/5');
+                    btn.classList.add('border-slate-200');
+                });
+            } else {
+                donationState.isCustom = false;
+            }
+            updateDonationUI();
+        }
+
+        function processDonation() {
+            const emailInput = document.getElementById('donor-email');
+            const donorName = document.getElementById('donor-name').value.trim() || 'Community Supporter';
+
+            if (!emailInput.value.trim() || !emailInput.checkValidity()) {
+                emailInput.focus();
+                emailInput.classList.add('ring-2', 'ring-red-500');
+                setTimeout(() => emailInput.classList.remove('ring-2', 'ring-red-500'), 2000);
+                return;
+            }
+
+            const activeAmount = donationState.isCustom
+                ? donationState.customValue
+                : (donationState.currency === 'XCD' ? donationState.xcdAmount : donationState.usdAmount);
+
+            const randomRef = `ARIM-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+
+            document.getElementById('modal-ref').textContent = randomRef;
+            document.getElementById('modal-donor').textContent = donorName;
+            document.getElementById('modal-amount').textContent = `$${activeAmount} ${donationState.currency} (${donationState.frequency})`;
+            document.getElementById('modal-purpose').textContent = donationState.purpose;
+
+            document.getElementById('donation-modal').classList.remove('hidden');
+        }
+
+        function closeDonationModal() {
+            document.getElementById('donation-modal').classList.add('hidden');
+        }
+
+        function copyReceiptDetails() {
+            const ref = document.getElementById('modal-ref').textContent;
+            const amount = document.getElementById('modal-amount').textContent;
+            const text = `Aftermath Recovery in Motion Inc. (Reg: 2026/C214) - Pledge Receipt ${ref} for ${amount}`;
+
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const btnText = document.getElementById('copy-btn-text');
+            btnText.textContent = 'Copied!';
+            setTimeout(() => btnText.textContent = 'Copy Receipt', 2000);
+        }
+
+        // Social Channels Launch Notification Form
+        document.getElementById('notify-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('notify-email').value.trim();
+            if (!email) return;
+            const feedback = document.getElementById('notify-feedback');
+            feedback.textContent = `Subscribed! We'll notify ${email} as soon as our social channels go live.`;
+            feedback.classList.remove('hidden');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
